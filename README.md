@@ -3,8 +3,8 @@
 Using the penguins.csv dataset, the goal of this analysis is to compare flipper lengths across three penguin species living across three islands.
 
 ## Content: 
--penguing.csv - Dataset containing species, island, bill length, flipper length, body mass, sex, and year.
--final_project_ma719.ipynb - a jupiter notebook containing the function and analysis of the poryect
+-penguing.csv: Dataset containing species, island, bill length, flipper length, body mass, sex, and year.
+-final_project_ma719.ipynb: a jupiter notebook containing the function and analysis of the poryect
 
 
 ## Findings: 
